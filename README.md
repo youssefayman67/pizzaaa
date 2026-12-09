@@ -9,7 +9,7 @@ my amazing pizza website
 2. Change colors:  change the main color #c8281e to #1e6bc8  The header and prices change together.
 3.  change the restaurant name to Pizzaaa@Hackclub
 4. edit the sentence under the title.
-5. Change prices: In index.html (line 27), change 120 EGP to a 67EGP
+5. Change prices: In index.html (line 27), change 120 EGP to a 123EGP
 
 ## Added features
 
