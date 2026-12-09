@@ -1,0 +1,67 @@
+/* ===== Change colors and font here ===== */
+:root {
+  --red: #c8281e;
+  --yellow: #f2b632;
+  --green: #2f6b3a;
+  --text: #2a2420;
+  --background: #fbf9f5;
+  --card: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--background);
+  line-height: 1.6;
+}
+
+/* Top section */
+.hero {
+  background: var(--red);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 { font-size: 3rem; margin: 0 0 10px; }
+
+.button {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--text);
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Sections */
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+h2 { font-size: 2rem; margin-top: 0; }
+
+/* Cards layout: they wrap automatically on phones */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid #e6dfd5;
+  border-radius: 12px;
+  padding: 18px;
+}
+.card h3 { margin: 0 0 6px; }
+.card p { margin: 0 0 10px; }
+.price { color: var(--red); font-weight: bold; }
+
+footer {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 24px;
+}
