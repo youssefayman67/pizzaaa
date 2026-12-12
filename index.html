@@ -8,7 +8,6 @@
 </head>
 <body>
 
-  <!-- ===== TOP SECTION ===== -->
   <header class="hero">
     <h1>Pizzaaa@Hackclub</h1>
     <p>besy pizza ever, made with love</p>
@@ -16,8 +15,7 @@
         <a class="button" style="margin-left:10px" href="https://wa.me/201230606707">Order on WhatsApp</a>
   </header>
 
-  <!-- ===== MENU =====
-       To add a pizza: copy one <div class="card"> block and paste it below. -->
+  
   <section id="menu">
     <h2>Menu</h2>
     <div class="grid">
@@ -48,8 +46,6 @@
       </div>
   </section>
 
-  <!-- ===== FACTS =====
-       To add a fact: copy one <div class="card"> block. -->
   <section id="facts">
     <h2>Pizza facts</h2>
     <div class="grid">
@@ -74,7 +70,27 @@
   </section>
 
   <!-- ===== ADD NEW SECTIONS HERE (contact, about, gallery...) ===== -->
+  <section id="reservation">
+  <h2>Book a table</h2>
+  <form class="reservation-form">
+    <label for="name">Your name</label>
+    <input type="text" id="name" name="name" required>
 
+    
+    <label for="phone">Phone number</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="date">Date</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="guests">Number of guests</label>
+    <input type="number" id="guests" name="guests" min="1" max="20" value="2" required>
+
+    <button type="submit" class="button">Book a table</button>
+  </form>
+</section>
+
+  
   <footer>
     <p>Open daily, 12 pm to 2 am. Cairo.</p>
   </footer>
