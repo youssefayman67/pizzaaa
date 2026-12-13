@@ -16,4 +16,4 @@ my amazing pizza website
 1. Adding a new pizza card  to the menu section
 2.  Adding a second button in the top section that opens WhatsApp chat.
 3. Adding a section with the phone number and address 
-
+4. Adding a section for booking tables
