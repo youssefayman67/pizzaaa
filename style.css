@@ -67,6 +67,5 @@ footer {
 }
 
 
-/* ===== Reservation form ===== */
 .reservation-form label { display: block; }
 .reservation-form input { width: 100%; padding: 8px; margin-bottom: 12px; box-sizing: border-box; }
